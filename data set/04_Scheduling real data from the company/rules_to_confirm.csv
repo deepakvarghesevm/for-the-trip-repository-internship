@@ -1,0 +1,5 @@
+﻿Rule,Demo Assumption,Status
+Overtime,Disabled,Pending
+Early completion,Allowed,Pending
+Line flexibility,Only eligible routing lines,Pending
+Priority,Earliest due date then order number,Pending
